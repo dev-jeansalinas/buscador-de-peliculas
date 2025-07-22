@@ -1,0 +1,95 @@
+.custom-container{
+    text-align: center;
+    background-color: rgb(233, 233, 233);
+    box-shadow: 3px 3px 10px rgb(122, 122, 122);
+    border-radius: 10px;
+    border: none;
+    padding: 10vh;
+}
+
+.titulo{
+    font-size: 3rem;
+    text-shadow: 1px 3px 3px #0dcaf0;
+}
+
+.custom-img{
+    width: 25vw;
+}
+
+.custom-input{
+    border: none;
+    border-bottom: .19rem solid #0dcaf0;
+    background-color: rgb(233, 233, 233);
+}
+
+.custom-input.form-control:focus{
+    outline: none;
+    border: none;
+}
+
+.custom-button{
+    width: 30%;
+}
+
+.custom-button:hover{
+    transform: scale(1.1);
+}
+
+#results{
+    margin-top: 20px;
+    text-align: left;
+}
+
+.movie{
+    min-height: 200px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: azure;
+    border-radius: 5px;
+}
+
+.movie img{
+    width: 100px;
+    float: left;
+    margin-right: 10px;
+}
+
+.movie h2{
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.movie p {
+    margin: 5px 0px;
+}
+
+/* responsive vertical */
+
+@media (max-width:600px) {
+    .custom-container{
+        padding: 1vh;
+        background-color: #f8f9fa;
+        box-shadow: none;
+    }
+    .titulo{
+        font-size: 2rem;
+    }
+    .custom-input{
+        width: 90%;
+        background-color: #f8f9fa;
+    }
+    .custom-button{
+        width: 50%;
+    }
+}
+
+@media screen and (max-height:600px) and (orientation: landscape) {
+    .custom-container{
+        width: 100vw;
+        box-shadow: none;
+        background-color: #f8f9fa;
+    }
+    .custom-input{
+        background-color: #f8f9fa;
+    }
+}
